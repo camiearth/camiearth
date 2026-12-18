@@ -13,7 +13,7 @@
 
 * 🌐 Personal Portfolio: [camiearth.github.io/Portfolio](https://camiearth.github.io/Portfolio/)
 * 🧪 Focusing on new projects at the intersection of AI, chemistry, and technology
-* 🚀 Passionate about emerging technologies and the future of scientific discovery
+* 🚀 Driven by scientific innovation, emerging technologies, and the pursuit of knowledge to shape the future of scientific discovery
 
  <div align="left">
   <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
